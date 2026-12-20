@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="300" viewBox="0 0 460 300">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+<radialGradient id="r"><stop offset="0" stop-color="#38BDF8" stop-opacity=".35"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient></defs>
+<rect x="2" y="2" width="456" height="296" rx="18" fill="#0A0F1E"/>
+<circle cx="400" cy="250" r="90" fill="url(#r)"><animate attributeName="r" values="70;100;70" dur="4s" repeatCount="indefinite"/></circle>
+<rect x="2" y="2" width="456" height="296" rx="18" fill="none" stroke="#38BDF8" stroke-opacity=".25" stroke-width="1.5"/>
+<rect x="2" y="2" width="456" height="296" rx="18" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="18 82"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="6s" repeatCount="indefinite"/></rect>
+<text x="28" y="48" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#F8FAFC">MediAssist</text>
+<text x="28" y="72" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94A3B8">Multimodal healthcare RAG assistant</text>
+<text x="28" y="104" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="12" fill="#38BDF8">FastAPI · LangChain · FAISS · React/TS</text>
+<line x1="28" y1="116" x2="432" y2="116" stroke="#1E293B"/>
+<text x="28" y="138" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#CBD5E1"><tspan fill="#38BDF8">▸ </tspan>Cross-encoder reranking: top 10 → best 4</text><text x="28" y="164" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#CBD5E1"><tspan fill="#38BDF8">▸ </tspan>JWT auth, consent checks, 10 req/min limit</text><text x="28" y="190" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#CBD5E1"><tspan fill="#38BDF8">▸ </tspan>55-case safety &amp; prompt-injection eval set</text>
+<text x="28" y="250" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="url(#g)">63.3% → 78.3%</text>
+<text x="28" y="272" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" letter-spacing="2" fill="#64748B">RECALL@4 · MRR 0.504 → 0.747</text></svg>
