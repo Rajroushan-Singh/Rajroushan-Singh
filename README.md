@@ -100,8 +100,7 @@ sequenceDiagram
 <br/>
 <img src="https://streak-stats.demolab.com?user=Rajroushan-Singh&theme=tokyonight&hide_border=true&background=0A0F1E&ring=0EA5E9&fire=818CF8&currStreakLabel=38BDF8" />
 <br/><br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rajroushan-Singh&theme=tokyo-night&hide_border=true&area=true&bg_color=0A0F1E&color=38BDF8&line=6366F1&point=F8FAFC" width="95%" />
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rajroushan-Singh&theme=tokyo-night&hide_border=true" width="95%" />
 
 <br/>
 
