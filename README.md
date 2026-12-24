@@ -5,7 +5,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/VIT_Pune-B.Tech_AI%20%26%20DS-0EA5E9?style=for-the-badge&labelColor=0A0F1E" />
-<img src="https://img.shields.io/badge/CGPA-8.77%2F10-6366F1?style=for-the-badge&labelColor=0A0F1E" />
+<img src="https://img.shields.io/badge/CGPA-8.9%2F10-6366F1?style=for-the-badge&labelColor=0A0F1E" />
 <img src="https://img.shields.io/badge/DSA-800%2B_Solved-0EA5E9?style=for-the-badge&labelColor=0A0F1E" />
 <img src="https://img.shields.io/badge/AWS-Certified_Cloud_Consultant-6366F1?style=for-the-badge&labelColor=0A0F1E&logo=amazonaws&logoColor=white" />
 <img src="https://komarev.com/ghpvc/?username=Rajroushan-Singh&style=for-the-badge&color=0EA5E9&labelColor=0A0F1E&label=VIEWS" />
