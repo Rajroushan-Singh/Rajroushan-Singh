@@ -27,12 +27,15 @@
 <div align="center">
 <table>
 <tr>
+<td><a href="https://github.com/Rajroushan-Singh/Helpdesk"><img src="assets/card-helpdesk.svg" width="460" alt="Helpdesk — Agentic AI IT Support" /></a></td>
 <td><img src="assets/card-mediassist.svg" width="460" alt="MediAssist" /></td>
-<td><img src="assets/card-iam.svg" width="460" alt="IAM Platform" /></td>
 </tr>
 <tr>
+<td><img src="assets/card-iam.svg" width="460" alt="IAM Platform" /></td>
 <td><img src="assets/card-ocr.svg" width="460" alt="Vehicle OCR Pipeline" /></td>
-<td><img src="assets/card-achievements.svg" width="460" alt="Achievements" /></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="assets/card-achievements.svg" width="460" alt="Achievements" /></td>
 </tr>
 </table>
 </div>
@@ -77,6 +80,49 @@ sequenceDiagram
     Note over A,D: Reused old token = replay detected, session revoked
     A-->>C: New JWT + new refresh token
 ```
+</details>
+
+<details>
+<summary><b>🧭 Helpdesk five-agent architecture</b></summary>
+
+Helpdesk combines a React frontend, a FastAPI backend, and a LangGraph workflow. Its five agents handle intake, clarification, policy knowledge, actions, and escalation. Sensitive mock actions can pause for administrator approval.
+
+```mermaid
+flowchart TD
+    EMP[Employee] --> UI[React frontend]
+    ADMIN[Administrator] --> UI
+    SUPPORT[Support agent] --> UI
+    UI --> API[FastAPI REST API<br/>JWT · SQLAlchemy]
+    API --> INTAKE[Intake Agent]
+
+    subgraph FLOW[LangGraph workflow]
+      INTAKE --> CLARIFY[Clarification Agent]
+      CLARIFY --> KNOWLEDGE[Knowledge Agent]
+      KNOWLEDGE --> ACTION[Action Agent]
+      ACTION --> ESCALATION[Escalation Agent]
+      CLARIFY -. missing details .-> PAUSE[Checkpoint pause]
+      PAUSE -. employee response .-> CLARIFY
+      ACTION -. sensitive mock action .-> APPROVAL[Admin approval]
+      APPROVAL --> ESCALATION
+    end
+
+    CLASSIFIER[scikit-learn classifier] -.-> INTAKE
+    EXTRACTOR[Groq extraction] -.-> INTAKE
+    POLICIES[15 IT policy documents] --> RETRIEVAL[Embeddings · FAISS · BM25 · reranking]
+    RETRIEVAL --> KNOWLEDGE
+    KNOWLEDGE -. grounded answer .-> GROQ[Groq answer generation]
+    ESCALATION -->|handoff| QUEUE[Admin escalation queue]
+    QUEUE --> HUMAN[Assigned support agent]
+    ESCALATION -->|no handoff| COMPLETE[Ticket completed]
+    API --> DB[(SQLite tickets and users)]
+    FLOW --> CHECKPOINT[(SQLite workflow checkpoints)]
+```
+
+**Stack:** React, Vite, Tailwind CSS, Python, FastAPI, LangGraph, Groq, scikit-learn, Sentence Transformers, FAISS, BM25, SQLAlchemy, SQLite, and JWT.
+
+**Project metrics:** 15 IT policies indexed into 421 chunks; a baseline LinearSVC classifier reported 73.47% test accuracy on 490 synthetic tickets across eight categories.
+
+[View the Helpdesk repository](https://github.com/Rajroushan-Singh/Helpdesk)
 </details>
 
 <br/>
