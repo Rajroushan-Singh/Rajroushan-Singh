@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
+  <title id="title">Helpdesk — Agentic AI IT Support</title>
+  <desc id="desc">A full-stack IT support prototype with five LangGraph agents, hybrid policy retrieval, and role-based human support workflows.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101a30"/>
+      <stop offset="1" stop-color="#0a0f1e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="914" height="534" rx="30" fill="url(#bg)" stroke="#273651" stroke-width="3"/>
+  <rect x="4" y="4" width="912" height="9" rx="5" fill="url(#accent)"/>
+  <circle cx="766" cy="92" r="102" fill="url(#glow)"/>
+  <circle cx="838" cy="164" r="44" fill="none" stroke="#38bdf8" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="838" cy="164" r="67" fill="none" stroke="#818cf8" stroke-opacity=".16" stroke-width="2"/>
+  <text x="54" y="62" fill="#38bdf8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="4">FLAGSHIP PROJECT · AI SUPPORT</text>
+  <text x="54" y="132" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="-1">Helpdesk</text>
+  <text x="56" y="169" fill="#a5b4fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="700">Agentic AI IT Support Platform</text>
+  <text x="56" y="215" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Routes employee tickets from intake to grounded guidance</text>
+  <text x="56" y="243" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">or a human support handoff.</text>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">
+    <rect x="55" y="272" width="166" height="38" rx="19" fill="#10263b" stroke="#1d5d80"/>
+    <text x="138" y="297" text-anchor="middle" fill="#8be1ff">React · FastAPI</text>
+    <rect x="232" y="272" width="132" height="38" rx="19" fill="#191d3c" stroke="#4e52a3"/>
+    <text x="298" y="297" text-anchor="middle" fill="#c4c6ff">LangGraph</text>
+    <rect x="375" y="272" width="144" height="38" rx="19" fill="#112d29" stroke="#20745e"/>
+    <text x="447" y="297" text-anchor="middle" fill="#9bf0d4">Hybrid RAG</text>
+    <rect x="530" y="272" width="104" height="38" rx="19" fill="#302519" stroke="#80602f"/>
+    <text x="582" y="297" text-anchor="middle" fill="#ffdaa0">Groq · FAISS</text>
+  </g>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="55" y="342" width="252" height="104" rx="18" fill="#101d31" stroke="#2b3b58" stroke-width="2"/>
+    <text x="78" y="383" fill="#67d9ff" font-size="32" font-weight="800">05</text>
+    <text x="130" y="378" fill="#f1f5f9" font-size="18" font-weight="700">LangGraph agents</text>
+    <text x="130" y="405" fill="#9aa9c0" font-size="14">Intake → Clarify → Knowledge</text>
+    <text x="130" y="426" fill="#9aa9c0" font-size="14">→ Action → Escalation</text>
+
+    <rect x="321" y="342" width="252" height="104" rx="18" fill="#101d31" stroke="#2b3b58" stroke-width="2"/>
+    <text x="344" y="383" fill="#71e3c1" font-size="32" font-weight="800">15</text>
+    <text x="396" y="378" fill="#f1f5f9" font-size="18" font-weight="700">IT policy docs</text>
+    <text x="396" y="405" fill="#9aa9c0" font-size="14">421 indexed chunks</text>
+    <text x="396" y="426" fill="#9aa9c0" font-size="14">FAISS + BM25 retrieval</text>
+
+    <rect x="587" y="342" width="278" height="104" rx="18" fill="#101d31" stroke="#2b3b58" stroke-width="2"/>
+    <text x="610" y="383" fill="#a5a4ff" font-size="30" font-weight="800">73.47%</text>
+    <text x="754" y="378" fill="#f1f5f9" font-size="17" font-weight="700">test accuracy</text>
+    <text x="610" y="424" fill="#9aa9c0" font-size="14">Baseline LinearSVC · synthetic ticket data</text>
+  </g>
+
+  <line x1="55" y1="475" x2="865" y2="475" stroke="#273651" stroke-width="2"/>
+  <text x="56" y="509" fill="#8493ad" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Human approval · clarification pauses · support-agent escalation</text>
+  <text x="865" y="509" text-anchor="end" fill="#38bdf8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="800">VIEW PROJECT  →</text>
+</svg>
